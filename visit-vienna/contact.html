@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="sightseeing.html">Sightseeing</a></li>
+                    <li><a href="gastronomy.html">Gastronomy</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>Contact &amp; Institutions</h1>
+
+            <!-- jump links to offices, hours, map, and form -->
+            <ul class="jump-links">
+                <li><a href="#offices">Main Offices</a></li>
+                <li><a href="#hours">Opening Hours</a></li>
+                <li><a href="#map">City Map</a></li>
+                <li><a href="#message-form">Contact Form</a></li>
+            </ul>
+
+            <!-- address element for main tourist office + dl list for other institutions -->
+            <section id="offices">
+                <h2>Tourist Information &amp; Main Offices</h2>
+                <address>
+                    <strong>Vienna Tourist Information (Main Office)</strong><br>
+                    Albertinaplatz / Maysedergasse, 1010 Vienna, Austria<br>
+                    Phone: <a href="tel:+43124555">+43 1 24 555</a> |
+                    Email: <a href="mailto:info@vienna-guide.example">info@vienna-guide.example</a>
+                </address>
+
+                <dl>
+                    <dt>Vienna City Hall (Rathaus)</dt>
+                    <dd>Friedrich-Schmidt-Platz 1, 1010 Vienna</dd>
+                    <dd>Phone: <a href="tel:+4314000">+43 1 4000</a> | Website: <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer">wien.gv.at</a></dd>
+
+                    <dt>Vienna Main Train Station (Hauptbahnhof)</dt>
+                    <dd>Am Hauptbahnhof 1, 1100 Vienna (<a href="https://www.oebb.at/en/" target="_blank" rel="noopener noreferrer" title="Austrian Federal Railways">ÖBB Trains</a>)</dd>
+
+                    <dt>Vienna International Airport (<abbr title="Vienna International Airport">VIE</abbr>)</dt>
+                    <dd>Flughafen Wien, 1300 Schwechat (<a href="https://www.viennaairport.com/en/passengers" target="_blank" rel="noopener noreferrer" title="Vienna Airport official site">viennaairport.com</a>)</dd>
+                </dl>
+            </section>
+
+            <!-- opening hours table using rowspan to merge shared days -->
+            <section id="hours">
+                <h2>Institution Opening Hours</h2>
+                <table>
+                    <caption>Standard Opening Hours of Main Institutions</caption>
+                    <thead>
+                        <tr>
+                            <th>Institution</th>
+                            <th>Days</th>
+                            <th>Opening Hours</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Tourist Information (Albertinaplatz)</td>
+                            <!-- rowspan="2" merges this cell across the first two rows -->
+                            <td rowspan="2">Monday &ndash; Sunday</td>
+                            <td><time datetime="09:00">09:00</time> &ndash; <time datetime="18:00">18:00</time></td>
+                        </tr>
+                        <tr>
+                            <td>Tourist Info (Main Train Station)</td>
+                            <td><time datetime="09:00">09:00</time> &ndash; <time datetime="17:00">17:00</time></td>
+                        </tr>
+                        <tr>
+                            <td>City Hall Public Services</td>
+                            <td>Monday &ndash; Friday</td>
+                            <td><time datetime="08:00">08:00</time> &ndash; <time datetime="15:30">15:30</time></td>
+                        </tr>
+                        <tr>
+                            <td>Major Museums (Average)</td>
+                            <td>Tuesday &ndash; Sunday</td>
+                            <td><time datetime="10:00">10:00</time> &ndash; <time datetime="18:00">18:00</time></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Hours may change on Austrian public holidays.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <!-- embedded interactive OpenStreetMap using iframe inside figure -->
+            <section id="map">
+                <h2>Interactive Map of Central Vienna</h2>
+                <figure>
+                    <iframe
+                        class="map-frame"
+                        title="Map of central Vienna"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=16.3450%2C48.1950%2C16.3950%2C48.2200&amp;layer=mapnik&amp;marker=48.2082%2C16.3738">
+                    </iframe>
+                    <figcaption>
+                        Central Vienna around St. Stephen's Cathedral &mdash;
+                        <a href="https://www.openstreetmap.org/?mlat=48.2082&amp;mlon=16.3738#map=14/48.2082/16.3738" target="_blank" rel="noopener noreferrer">Open larger map on OpenStreetMap</a>
+                    </figcaption>
+                </figure>
+            </section>
+
+            <!-- pure HTML5 contact form with built-in browser validation (required, email) -->
+            <section id="message-form">
+                <h2>Send Us a Message</h2>
+                <p>Have a question about visiting Vienna? Fill out the form below.</p>
+                <form action="#" method="post">
+                    <!-- fieldset + legend visually groups the personal details inputs -->
+                    <fieldset>
+                        <legend>Your Details</legend>
+
+                        <label for="fullname">Your Name:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Anna Novak" required>
+
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="anna@example.com" required>
+
+                        <label for="visit-date">Planned Visit Date (optional):</label>
+                        <input type="date" id="visit-date" name="visit-date">
+
+                        <!-- radio buttons share the same name so only one can be picked -->
+                        <span>Visitor Type:</span>
+                        <div class="inline-options">
+                            <label><input type="radio" name="visitor-type" value="tourist" checked> Tourist</label>
+                            <label><input type="radio" name="visitor-type" value="student"> Student</label>
+                            <label><input type="radio" name="visitor-type" value="local"> Local Resident</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- second fieldset for the topic and message -->
+                    <fieldset>
+                        <legend>Your Question</legend>
+
+                        <label for="topic">Topic:</label>
+                        <select id="topic" name="topic">
+                            <option value="sightseeing">Sightseeing &amp; Tickets</option>
+                            <option value="events">Events &amp; Concerts</option>
+                            <option value="transport">Public Transport</option>
+                            <option value="accommodation">Accommodation</option>
+                        </select>
+
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your question here..." required></textarea>
+
+                        <div class="inline-options">
+                            <label><input type="checkbox" name="newsletter" value="yes"> Send me monthly Vienna event updates</label>
+                        </div>
+                    </fieldset>
+
+                    <!-- submit checks required fields; reset clears the form -->
+                    <div class="form-actions">
+                        <button type="submit">Send Message</button>
+                        <button type="reset">Clear Form</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <div class="aside-block">
+                <h2>Getting to Vienna</h2>
+                <ul>
+                    <li><strong>From Airport:</strong> S-Bahn S7 reaches the center in ~25 min; <a href="https://www.cityairporttrain.com/en/home" target="_blank" rel="noopener noreferrer">CAT Express</a> takes 16 min.</li>
+                    <li><strong>By Train:</strong> Direct Railjet and EuroCity trains connect Vienna Hauptbahnhof with Brno (~1h 30m), Prague, and Budapest.</li>
+                    <li><strong>By Bus:</strong> International buses arrive at Erdberg (VIB) or Hauptbahnhof.</li>
+                </ul>
+            </div>
+
+            <div class="aside-block">
+                <h2>Lost &amp; Found</h2>
+                <p>
+                    Lost something in the city or on public transport? Contact Vienna's Central Lost Property
+                    Office at Siebenbrunnenfeldgasse 3, 1050 Vienna.
+                </p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>

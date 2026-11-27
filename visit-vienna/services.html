@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="sightseeing.html">Sightseeing</a></li>
+                    <li><a href="gastronomy.html">Gastronomy</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>Services for Visitors &amp; Locals</h1>
+
+            <!-- jump links to the three service categories -->
+            <ul class="jump-links">
+                <li><a href="#transport">Public Transport</a></li>
+                <li><a href="#accommodation">Accommodation</a></li>
+                <li><a href="#practical">Practical Info</a></li>
+            </ul>
+
+            <!-- public transport info + ticket table -->
+            <section id="transport">
+                <h2>Public Transport (Wiener Linien)</h2>
+                <img src="images/tram.jpg" alt="Red and yellow Vienna trams stopping at a station" class="feature-img">
+                <p>
+                    Vienna's public transport network is operated by
+                    <a href="https://www.wienerlinien.at/web/wl-en" target="_blank" rel="noopener noreferrer" title="Wiener Linien official website">Wiener Linien</a>.
+                    A single ticket works across all 5 metro lines (U-Bahn), trams, buses, and S-Bahn trains inside the city zone.
+                </p>
+
+                <!-- data table comparing common ticket passes -->
+                <table>
+                    <caption>Common Public Transport Tickets in Vienna</caption>
+                    <thead>
+                        <tr>
+                            <th>Ticket Type</th>
+                            <th>Validity</th>
+                            <th>Best For</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Single Ticket</td>
+                            <td>One direction with transfers</td>
+                            <td>Occasional short rides</td>
+                        </tr>
+                        <tr>
+                            <td>24 / 48 / 72-Hour Pass</td>
+                            <td>Unlimited travel from validation</td>
+                            <td>Weekend city trips</td>
+                        </tr>
+                        <tr>
+                            <td>7-Day Pass</td>
+                            <td>Unlimited travel for 7 days</td>
+                            <td>Week-long stays</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Tickets can be bought at U-Bahn ticket machines or via the WienMobil mobile app.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <!-- accommodation guide by neighborhood -->
+            <section id="accommodation">
+                <h2>Accommodation by District</h2>
+                <ul>
+                    <li><strong>Innere Stadt (District 1):</strong> Luxury historic hotels within walking distance of major monuments.</li>
+                    <li><strong>Leopoldstadt (District 2):</strong> Mid-range hotels close to Prater Park and the Danube Canal.</li>
+                    <li><strong>Neubau (District 7):</strong> Boutique hotels near museums, design shops, and cafés.</li>
+                    <li><strong>Favoriten &amp; Rudolfsheim (Districts 10 &amp; 15):</strong> Budget hostels near Hauptbahnhof and Westbahnhof.</li>
+                </ul>
+            </section>
+
+            <!-- details/summary creates collapsible boxes natively in HTML5 without JS -->
+            <section id="practical">
+                <h2>Practical Info for Locals &amp; Tourists</h2>
+                <!-- open attribute makes the first panel expanded by default -->
+                <details open>
+                    <summary>Drinking Water</summary>
+                    <p>
+                        Vienna's tap water flows directly from Alpine mountain springs. It is fresh, cold, and safe
+                        to drink everywhere, with free public drinking fountains across the city.
+                    </p>
+                </details>
+                <details>
+                    <summary>Shop Opening Hours</summary>
+                    <p>
+                        Most shops open Monday to Friday (<time datetime="08:00">08:00</time>&ndash;<time datetime="19:00">19:00</time>)
+                        and Saturday (<time datetime="08:00">08:00</time>&ndash;<time datetime="18:00">18:00</time>).
+                        On Sundays, regular retail stores are closed, except bakeries and supermarkets inside major train stations.
+                    </p>
+                </details>
+                <details>
+                    <summary>Cycling &amp; City Bikes</summary>
+                    <p>
+                        Vienna has over 1,600 km of bike lanes. You can rent a city bike through the
+                        <a href="https://www.wienerlinien.at/wienmobil/rad" target="_blank" rel="noopener noreferrer" title="WienMobil Rad bike sharing">WienMobil Rad</a>
+                        network across all 23 districts.
+                    </p>
+                </details>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <div class="aside-block">
+                <h2>Emergency Numbers</h2>
+                <!-- tel: links let mobile users call directly by tapping the number -->
+                <ul>
+                    <li><strong>EU Emergency:</strong> <a href="tel:112">112</a></li>
+                    <li><strong>Police:</strong> <a href="tel:133">133</a></li>
+                    <li><strong>Ambulance:</strong> <a href="tel:144">144</a></li>
+                    <li><strong>Fire Brigade:</strong> <a href="tel:122">122</a></li>
+                    <li><strong>Health Advice:</strong> <a href="tel:1450">1450</a></li>
+                </ul>
+            </div>
+
+            <div class="aside-block">
+                <h2>Useful Services</h2>
+                <ul>
+                    <li>Free Wi-Fi at major squares and stations</li>
+                    <li>24/7 night U-Bahn on Friday and Saturday nights</li>
+                    <li>Contactless card payments widely accepted</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>

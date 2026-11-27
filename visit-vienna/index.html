@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="sightseeing.html">Sightseeing</a></li>
+                    <li><a href="gastronomy.html">Gastronomy</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>Welcome to Vienna</h1>
+
+            <!-- internal #anchor links to jump directly to sections on this page -->
+            <ul class="jump-links">
+                <li><a href="#intro">Overview</a></li>
+                <li><a href="#pictures">Gallery</a></li>
+                <li><a href="#seasons">When to Visit</a></li>
+            </ul>
+
+            <!-- main hero banner photo -->
+            <img src="images/hero.jpg" alt="Schönbrunn Palace and courtyard in Vienna" class="hero-img">
+
+            <!-- intro section with short overview and a quote -->
+            <section id="intro">
+                <h2>Why Visit Vienna?</h2>
+                <p>
+                    Vienna is a city where history is part of everyday life.
+                    You can walk through imperial gardens in the morning,
+                    visit world-famous art collections in the afternoon,
+                    and finish the day listening to classical music.
+                    Many of its most famous attractions are located
+                    within walking distance of the historic city center.
+                </p>
+                <p>
+                    The city is also known for its traditional coffeehouses.
+                    Places such as Café Central and Café Sperl offer a glimpse
+                    into Viennese culture, where spending an afternoon
+                    reading a newspaper over coffee is a long-standing tradition.
+                </p>
+
+                <!-- blockquote + cite for a highlighted quote -->
+                <blockquote>
+                    &ldquo;The streets of Vienna are paved with culture, the streets of other cities with asphalt.&rdquo;
+                    <footer>&mdash; <cite>Karl Kraus</cite>, Austrian writer and journalist</footer>
+                </blockquote>
+            </section>
+
+            <hr>
+
+            <!-- 3-column photo gallery using figure and figcaption -->
+            <section id="pictures">
+                <h2>Vienna in Pictures</h2>
+                <p>
+                    Vienna's architecture reflects its long history as an
+                    imperial capital. From Gothic cathedrals to Baroque
+                    palaces, the city offers many different architectural
+                    styles. Here are three landmarks worth discovering
+                    during your visit.
+                </p>
+                <div class="gallery">
+                    <figure>
+                        <img src="images/stephansdom.jpg" alt="St. Stephen's Cathedral tiled roof and tower in Vienna">
+                        <!-- target="_blank" opens external links in a new tab -->
+                        <figcaption>St. Stephen's Cathedral (<a href="https://www.stephanskirche.at/" target="_blank" rel="noopener noreferrer" title="Stephansdom official site">Stephansdom</a>)</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/belvedere.jpg" alt="Grand Baroque staircase inside Belvedere Palace in Vienna">
+                        <figcaption><a href="https://www.belvedere.at/en" target="_blank" rel="noopener noreferrer" title="Belvedere Museum website">Belvedere Palace</a> Interior</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/karlskirche.jpg" alt="Karlskirche Baroque church at Karlsplatz in Vienna">
+                        <figcaption><a href="https://www.karlskirche.at/en" target="_blank" rel="noopener noreferrer" title="Karlskirche official website">Karlskirche</a> at Karlsplatz</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- travel advice by season -->
+            <section id="seasons">
+                <h2>When to Visit</h2>
+                <div class="info-box">
+                    <p>
+                        <strong>Spring &amp; Summer (April &ndash; September):</strong> Ideal for palace gardens, outdoor cafés,
+                        and cycling along the Danube Island.
+                    </p>
+                    <p>
+                        <strong>Autumn (October &ndash; November):</strong>
+                        A quieter time to explore Vienna's museums,
+                        enjoy the colorful parks, and discover the
+                        city's traditional coffeehouses.
+                    </p>
+                    <p>
+                        <!-- mark highlights important keywords -->
+                        <strong>Winter (November &ndash; February):</strong> Famous for festive <mark>Christmas markets</mark> in front of
+                        City Hall and the traditional Viennese ball season.
+                    </p>
+                </div>
+
+                <h3>How Many Days Do You Need?</h3>
+                <p>
+                    A weekend is enough to discover the historic center,
+                    St. Stephen's Cathedral, and some of Vienna's famous
+                    coffeehouses. With three or four days, you can also
+                    visit Schönbrunn Palace, explore the Belvedere Museum,
+                    and spend an afternoon in the Prater.
+                </p>
+                <p>
+                    Vienna has an extensive public transport network,
+                    making it easy to travel between attractions.
+                    If you are planning your first trip, take a look
+                    at our <a href="services.html">transport and visitor guide</a>.
+                </p>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <!-- 2x2 grid of quick facts about Vienna -->
+            <div class="aside-block">
+                <h2>Vienna at a Glance</h2>
+                <div class="facts-grid">
+                    <div class="fact">
+                        <strong>Austria</strong>
+                        <span>Country (<abbr title="European Union">EU</abbr>)</span>
+                    </div>
+                    <div class="fact">
+                        <strong>~2 million</strong>
+                        <span>Population</span>
+                    </div>
+                    <div class="fact">
+                        <strong>German</strong>
+                        <span>Language</span>
+                    </div>
+                    <div class="fact">
+                        <strong>EUR</strong>
+                        <span>Currency</span>
+                    </div>
+                </div>
+                <p class="district-note">Vienna is divided into 23 districts.</p>
+            </div>
+
+            <!-- external links to official websites -->
+            <div class="aside-block sidebar-links">
+                <h2>Official Resources</h2>
+                <ul>
+                    <li><a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism">Wien.info Tourism</a></li>
+                    <li><a href="https://www.schoenbrunn.at/en/" target="_blank" rel="noopener noreferrer" title="Schönbrunn Palace tickets and info">Schönbrunn Palace</a></li>
+                    <li><a href="https://www.wienerlinien.at/web/wl-en" target="_blank" rel="noopener noreferrer" title="Vienna Public Transport">Wiener Linien Transport</a></li>
+                    <li><a href="https://www.wiener-staatsoper.at/en/" target="_blank" rel="noopener noreferrer" title="Vienna State Opera schedule">Vienna State Opera</a></li>
+                </ul>
+            </div>
+
+            <!-- quick links to other pages in our site -->
+            <div class="aside-block sidebar-links">
+                <h2>Explore This Guide</h2>
+                <ul>
+                    <li><a href="sightseeing.html">Top Sights &amp; Palaces</a></li>
+                    <li><a href="events.html">Events Calendar</a></li>
+                    <li><a href="gastronomy.html">Food &amp; Coffeehouses</a></li>
+                    <li><a href="contact.html">Map &amp; Contact</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>

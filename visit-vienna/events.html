@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html" class="active">Events</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="sightseeing.html">Sightseeing</a></li>
+                    <li><a href="gastronomy.html">Gastronomy</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>News &amp; Events</h1>
+
+            <!-- jump links to the two main sections -->
+            <ul class="jump-links">
+                <li><a href="#highlights">Latest Highlights</a></li>
+                <li><a href="#calendar">Annual Calendar</a></li>
+            </ul>
+
+            <!-- news section with individual article blocks -->
+            <section id="highlights">
+                <h2>Latest Highlights</h2>
+
+                <article>
+                    <h3>Christmas Market at Rathausplatz</h3>
+                    <!-- time tag gives dates a machine-readable format -->
+                    <p><strong>Dates:</strong> <time datetime="2026-11-15">November 15</time> &ndash; <time datetime="2026-12-26">December 26</time></p>
+                    <img src="images/christmas.jpg" alt="Christmas market wooden stalls in front of Vienna City Hall" class="feature-img">
+                    <p>
+                        Every winter, the square in front of Vienna's Gothic City Hall transforms into the
+                        <a href="https://www.christkindlmarkt.at/en/" target="_blank" rel="noopener noreferrer" title="Christkindlmarkt official website">Viennese Dream Christmas Market</a>.
+                        Visitors can browse over 100 wooden stalls selling handmade ornaments, gingerbread,
+                        roasted chestnuts, and hot punch, or skate on the ice rink in the park.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>New Year's Concert at the Musikverein</h3>
+                    <p><strong>Date:</strong> <time datetime="2027-01-01">January 1, 2027</time></p>
+                    <img src="images/musikverein.jpg" alt="Golden Hall of the Musikverein concert venue in Vienna" class="feature-img">
+                    <p>
+                        Performed by the
+                        <a href="https://www.wienerphilharmoniker.at/en/" target="_blank" rel="noopener noreferrer" title="Vienna Philharmonic official website">Vienna Philharmonic</a>
+                        in the Golden Hall of the
+                        <a href="https://www.musikverein.at/en/" target="_blank" rel="noopener noreferrer" title="Musikverein concert hall">Musikverein</a>,
+                        this concert celebrates the waltzes of the Strauss family and is broadcast to over 90 countries.
+                    </p>
+                </article>
+            </section>
+
+            <!-- calendar data table (uses caption, thead, tbody, tfoot and colspan) -->
+            <section id="calendar">
+                <h2>Annual Events Calendar</h2>
+                <table>
+                    <caption>Major Annual Cultural Events in Vienna</caption>
+                    <thead>
+                        <tr>
+                            <th>Season / Date</th>
+                            <th>Event</th>
+                            <th>Location</th>
+                            <th>Entry</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><time datetime="2027-01-01">January 1</time></td>
+                            <td>New Year's Concert</td>
+                            <td>Musikverein</td>
+                            <td>Ticketed (lottery)</td>
+                        </tr>
+                        <tr>
+                            <td>February</td>
+                            <td>Vienna Opera Ball</td>
+                            <td>Vienna State Opera</td>
+                            <td>Ticketed</td>
+                        </tr>
+                        <tr>
+                            <td>May &ndash; June</td>
+                            <td>Vienna Festival (Wiener Festwochen)</td>
+                            <td>Various Venues</td>
+                            <td>Mixed</td>
+                        </tr>
+                        <tr>
+                            <td>June</td>
+                            <td><a href="https://donauinselfest.at/" target="_blank" rel="noopener noreferrer" title="Donauinselfest website">Donauinselfest</a></td>
+                            <td>Danube Island</td>
+                            <td><mark>Free entry</mark></td>
+                        </tr>
+                        <tr>
+                            <td>July &ndash; August</td>
+                            <td>Rathausplatz Film Festival</td>
+                            <td>City Hall Square</td>
+                            <td><mark>Free entry</mark></td>
+                        </tr>
+                        <tr>
+                            <td>Nov &ndash; Dec</td>
+                            <td>Viennese Christmas Markets</td>
+                            <td>Rathausplatz &amp; Schönbrunn</td>
+                            <td><mark>Free entry</mark></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <!-- colspan merges all 4 columns for the note at the bottom -->
+                            <td colspan="4">Note: Exact dates vary each year. Check <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer">wien.info</a> before booking.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <div class="aside-block">
+                <h2>Ticket Tips</h2>
+                <p>
+                    For the Vienna State Opera, affordable standing-room tickets are sold shortly before
+                    each performance.
+                </p>
+                <p>
+                    Summer open-air events like Donauinselfest and the Rathausplatz Film Festival offer
+                    <mark>free entry</mark>.
+                </p>
+            </div>
+
+            <div class="aside-block">
+                <h2>Cultural Seasons</h2>
+                <ul>
+                    <li><strong>Jan &ndash; Feb:</strong> Ball Season</li>
+                    <li><strong>May &ndash; Aug:</strong> Open-Air Festivals</li>
+                    <li><strong>Sep &ndash; Nov:</strong> Wine Harvest (Heuriger)</li>
+                    <li><strong>Nov &ndash; Dec:</strong> Advent Markets</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>

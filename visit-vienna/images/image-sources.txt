@@ -1,0 +1,25 @@
+Image Sources (Wikimedia Commons)
+=================================
+All photos below are saved locally in this folder as compressed JPEG files.
+Original files and license details are available on Wikimedia Commons:
+
+beethoven.jpg   -> https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven.jpg
+belvedere.jpg   -> https://commons.wikimedia.org/wiki/Special:FilePath/Vienna_-_Belvedere_Palace_-_6957.jpg
+cafe.jpg        -> https://commons.wikimedia.org/wiki/Special:FilePath/Cafe_Central,_Vienna.jpg
+christmas.jpg   -> https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus_Wien_Christkindlmarkt_Front_Panorama.jpg
+freud.jpg       -> https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund_Freud,_by_Max_Halberstadt.jpg
+hero.jpg        -> https://commons.wikimedia.org/wiki/Special:FilePath/Sch%C3%B6nbrunn_Palace.jpg
+hofburg.jpg     -> https://commons.wikimedia.org/wiki/Special:FilePath/Hofburg_Palace,_Vienna.jpg
+karlskirche.jpg -> https://commons.wikimedia.org/wiki/Special:FilePath/Karlskirche_Vienna.jpg
+klimt.jpg       -> https://commons.wikimedia.org/wiki/Special:FilePath/Klimt_-_The_Kiss.jpg
+mozart.jpg      -> https://commons.wikimedia.org/wiki/Special:FilePath/Wolfgang-amadeus-mozart_1.jpg
+musikverein.jpg -> https://commons.wikimedia.org/wiki/Special:FilePath/Musikverein_Goldener_Saal.jpg
+naschmarkt.jpg  -> https://commons.wikimedia.org/wiki/Special:FilePath/Wien,_Naschmarkt_--_2018_--_3109.jpg
+opera.jpg       -> https://commons.wikimedia.org/wiki/Special:FilePath/Vienna_State_Opera.jpg
+prater.jpg      -> https://commons.wikimedia.org/wiki/Special:FilePath/Wien,_Prater,_Riesenrad_--_2018_--_3163.jpg
+rathaus.jpg     -> https://commons.wikimedia.org/wiki/Special:FilePath/Rathaus_Wien.jpg
+sacher.jpg      -> https://commons.wikimedia.org/wiki/Special:FilePath/Wien_-_Sachertorte.jpg
+schnitzel.jpg   -> https://commons.wikimedia.org/wiki/Special:FilePath/Wiener_Schnitzel.jpg
+sisi.jpg        -> https://commons.wikimedia.org/wiki/Special:FilePath/Elisabeth_of_Austria,_by_Franz_Xaver_Winterhalter.jpg
+stephansdom.jpg -> https://commons.wikimedia.org/wiki/Special:FilePath/Stephansdom-Vienna-Austria.jpg
+tram.jpg        -> https://commons.wikimedia.org/wiki/Special:FilePath/Vienna_Ring_Tram_14.JPG

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html" class="active">History</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="sightseeing.html">Sightseeing</a></li>
+                    <li><a href="gastronomy.html">Gastronomy</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>History of Vienna</h1>
+
+            <!-- jump links to page sections -->
+            <ul class="jump-links">
+                <li><a href="#timeline">Historical Timeline</a></li>
+                <li><a href="#heritage">UNESCO Heritage</a></li>
+            </ul>
+
+            <!-- top banner photo of the Hofburg entrance -->
+            <img src="images/hofburg.jpg" alt="Michaelertrakt entrance of Hofburg Imperial Palace in Vienna" class="hero-img">
+
+            <!-- ordered list (ol) used because historical periods follow a chronological order -->
+            <section id="timeline">
+                <h2>From Roman Camp to European Capital</h2>
+                <p>
+                    Vienna's location at the crossroads of Central Europe shaped its destiny for over two millennia.
+                    Below are the five main eras that built the city we see today.
+                </p>
+                <ol>
+                    <li>
+                        <strong>Roman Roots (1st Century AD):</strong> The Romans built a military camp called
+                        <em>Vindobona</em> along the Danube frontier, right where Vienna's First District stands today.
+                    </li>
+                    <li>
+                        <strong>Middle Ages &amp; Babenberg Rule (<time datetime="1156">1156</time>&ndash;<time datetime="1246">1246</time>):</strong>
+                        Vienna became a prosperous trading town and construction began on St. Stephen's Cathedral.
+                    </li>
+                    <li>
+                        <strong>The Habsburg Empire (<time datetime="1278">1278</time>&ndash;<time datetime="1918">1918</time>):</strong>
+                        For more than six centuries, the Habsburg dynasty made Vienna the political and cultural center of
+                        Central Europe. Grand Baroque palaces such as Schönbrunn and Belvedere date from this period.
+                    </li>
+                    <li>
+                        <strong>The Ringstraße Era (<time datetime="1857">1857</time>&ndash;<time datetime="1914">1914</time>):</strong>
+                        Emperor Franz Joseph I replaced the old medieval city walls with the grand Ringstraße boulevard,
+                        adding the Parliament, City Hall, State Opera, University, and major museums.
+                    </li>
+                    <li>
+                        <strong>Modern Vienna (<time datetime="1918">1918</time> &ndash; Present):</strong>
+                        As the capital of the Republic of Austria, Vienna rebuilt after World War II and now serves as
+                        a peaceful diplomatic hub hosting one of the four official headquarters of the
+                        <abbr title="United Nations">UN</abbr>.
+                    </li>
+                </ol>
+            </section>
+
+            <hr>
+
+            <!-- UNESCO heritage overview -->
+            <section id="heritage">
+                <h2>Architectural Heritage</h2>
+                <img src="images/rathaus.jpg" alt="Neo-Gothic Vienna City Hall (Rathaus) seen from Rathauspark" class="feature-img">
+                <p>
+                    In <time datetime="2001">2001</time>, the Historic Centre of Vienna was inscribed on the
+                    <a href="https://whc.unesco.org/en/list/1033/" target="_blank" rel="noopener noreferrer" title="UNESCO listing for Vienna">
+                        <abbr title="United Nations Educational, Scientific and Cultural Organization">UNESCO</abbr> World Heritage List</a>.
+                    A single walk through the inner city lets you admire Gothic churches, Baroque palaces,
+                    Art Nouveau facades, and 19th-century boulevards within minutes of one another.
+                </p>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <div class="aside-block">
+                <h2>Key Years</h2>
+                <ul>
+                    <li><strong>1365:</strong> <a href="https://www.univie.ac.at/en/" target="_blank" rel="noopener noreferrer" title="University of Vienna">University of Vienna</a> founded</li>
+                    <li><strong>1683:</strong> End of the Siege of Vienna</li>
+                    <li><strong>1814:</strong> Congress of Vienna</li>
+                    <li><strong>1897:</strong> Giant Ferris Wheel built</li>
+                    <li><strong>2001:</strong> UNESCO Heritage status</li>
+                </ul>
+            </div>
+
+            <div class="aside-block sidebar-links">
+                <h2>Continue Reading</h2>
+                <ul>
+                    <li><a href="people.html">Famous People of Vienna</a></li>
+                    <li><a href="sightseeing.html">Palaces &amp; Landmarks</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sightseeing | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="sightseeing.html" class="active">Sightseeing</a></li>
+                    <li><a href="gastronomy.html">Gastronomy</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>Top Sightseeing in Vienna</h1>
+
+            <!-- jump links to jump between palaces and parks -->
+            <ul class="jump-links">
+                <li><a href="#palaces">Palaces &amp; Landmarks</a></li>
+                <li><a href="#parks">Parks &amp; Nature</a></li>
+            </ul>
+
+            <!-- historic buildings and palaces -->
+            <section id="palaces">
+                <h2>Palaces &amp; Historic Landmarks</h2>
+
+                <article>
+                    <h3>Schönbrunn Palace</h3>
+                    <img src="images/hero.jpg" alt="Schönbrunn Palace facade and courtyard" class="feature-img">
+                    <p>
+                        The former imperial summer residence features 1,441 rooms, manicured Baroque gardens,
+                        the hilltop Gloriette viewpoint, and Tiergarten Schönbrunn &mdash; the oldest operating zoo in the world.
+                        Official tickets and hours:
+                        <a href="https://www.schoenbrunn.at/en/" target="_blank" rel="noopener noreferrer" title="Schönbrunn Palace official website">schoenbrunn.at</a>.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>St. Stephen's Cathedral (Stephansdom)</h3>
+                    <img src="images/stephansdom.jpg" alt="St. Stephen's Cathedral colorful roof and Gothic spire" class="feature-img">
+                    <p>
+                        Standing in the center of Vienna, this Gothic cathedral is famous for its colorful glazed-tile roof
+                        and 136-meter South Tower. Visitors can climb 343 steps for panoramic views across the city.
+                        More info: <a href="https://www.stephanskirche.at/" target="_blank" rel="noopener noreferrer" title="St. Stephen's Cathedral website">stephanskirche.at</a>.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Vienna State Opera (Wiener Staatsoper)</h3>
+                    <img src="images/opera.jpg" alt="Vienna State Opera building on the Ringstraße at dusk" class="feature-img">
+                    <p>
+                        Opened in 1869, the Vienna State Opera stages around 300 opera and ballet performances every season.
+                        Even if you do not attend an evening show, guided daytime tours are available via
+                        <a href="https://www.wiener-staatsoper.at/en/" target="_blank" rel="noopener noreferrer" title="Vienna State Opera official site">wiener-staatsoper.at</a>.
+                    </p>
+                </article>
+            </section>
+
+            <hr>
+
+            <!-- parks and outdoor nature spots -->
+            <section id="parks">
+                <h2>Parks &amp; Outdoor Attractions</h2>
+
+                <article>
+                    <h3>Prater Park &amp; Giant Ferris Wheel</h3>
+                    <img src="images/prater.jpg" alt="Steel structure of the Riesenrad Giant Ferris Wheel in Vienna Prater" class="feature-img">
+                    <p>
+                        The Prater combines a historic amusement park with kilometers of peaceful tree-lined trails.
+                        Its iconic <em>Riesenrad</em> Ferris wheel has been turning since 1897:
+                        <a href="https://www.wienerriesenrad.com/en" target="_blank" rel="noopener noreferrer" title="Giant Ferris Wheel website">wienerriesenrad.com</a>.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Danube Island (Donauinsel)</h3>
+                    <p>
+                        This 21-kilometer-long green island between the Danube and the New Danube is Vienna's favorite
+                        summer spot for cycling, swimming, jogging, and relaxing by the water.
+                    </p>
+                </article>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <div class="aside-block">
+                <h2>One-Day Walking Route</h2>
+                <!-- ordered list showing the recommended walking sequence -->
+                <ol>
+                    <li>Start at Stephansplatz</li>
+                    <li>Walk along Graben to Hofburg</li>
+                    <li>Pass Volksgarten &amp; Rathaus</li>
+                    <li>Continue to the MuseumsQuartier</li>
+                    <li>Finish at Vienna State Opera</li>
+                </ol>
+            </div>
+
+            <div class="aside-block">
+                <h2>Sightseeing Tip</h2>
+                <p>
+                    The historic First District is compact and mostly pedestrian-friendly.
+                    For an inexpensive sightseeing loop, hop on Tram 1 or 2 along the Ringstraße.
+                </p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famous People | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="people.html" class="active">People</a></li>
+                    <li><a href="sightseeing.html">Sightseeing</a></li>
+                    <li><a href="gastronomy.html">Gastronomy</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>Famous People of Vienna</h1>
+            <p>
+                For centuries, Vienna attracted composers, painters, scientists, and thinkers who shaped
+                European culture. Explore five iconic figures closely connected to the city and the museums
+                preserving their legacy.
+            </p>
+
+            <!-- 2-column CSS Grid of portrait cards (1 column on phones) -->
+            <section class="card-grid">
+                <article class="card">
+                    <!-- portrait-img aligns cropping to the top so faces stay centered -->
+                    <img src="images/mozart.jpg" alt="Portrait of composer Wolfgang Amadeus Mozart" class="portrait-img">
+                    <h3>Wolfgang Amadeus Mozart (1756&ndash;1791)</h3>
+                    <p>
+                        Although born in Salzburg, Mozart spent his most creative decade in Vienna, composing
+                        <em>The Marriage of Figaro</em>, <em>Don Giovanni</em>, and <em>The Magic Flute</em>.
+                        You can visit his former apartment at
+                        <a href="https://www.mozarthausvienna.at/en/" target="_blank" rel="noopener noreferrer" title="Mozarthaus Vienna official website">Mozarthaus Vienna</a>.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <img src="images/beethoven.jpg" alt="Portrait of composer Ludwig van Beethoven" class="portrait-img">
+                    <h3>Ludwig van Beethoven (1770&ndash;1827)</h3>
+                    <p>
+                        Beethoven moved to Vienna at age 21 and lived here for the rest of his life.
+                        He premiered his Symphony No. 9 in Vienna in 1824 and rests at the Central Cemetery (Zentralfriedhof).
+                        Read more on <a href="https://en.wikipedia.org/wiki/Ludwig_van_Beethoven" target="_blank" rel="noopener noreferrer" title="Beethoven on Wikipedia">Wikipedia</a>.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <img src="images/klimt.jpg" alt="The Kiss golden painting by Gustav Klimt" class="portrait-img">
+                    <h3>Gustav Klimt (1862&ndash;1918)</h3>
+                    <p>
+                        Born in Baumgarten near Vienna, Klimt was the leading painter of the Vienna Secession art movement.
+                        His golden masterpiece <em>The Kiss</em> is the highlight of the
+                        <a href="https://www.belvedere.at/en" target="_blank" rel="noopener noreferrer" title="Belvedere Museum">Upper Belvedere Museum</a>.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <img src="images/freud.jpg" alt="Historical photograph of Sigmund Freud" class="portrait-img">
+                    <h3>Sigmund Freud (1856&ndash;1939)</h3>
+                    <p>
+                        The founder of psychoanalysis lived and worked at Berggasse 19 for 47 years.
+                        His former home and practice are open to visitors today as the
+                        <a href="https://www.freud-museum.at/en/" target="_blank" rel="noopener noreferrer" title="Sigmund Freud Museum Vienna">Sigmund Freud Museum</a>.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <img src="images/sisi.jpg" alt="Portrait of Empress Elisabeth of Austria (Sisi)" class="portrait-img">
+                    <h3>Empress Elisabeth &ldquo;Sisi&rdquo; (1837&ndash;1898)</h3>
+                    <p>
+                        Married to Emperor Franz Joseph I, Empress Elisabeth became famous for her independent spirit,
+                        travels, and poetry. Discover her story at the
+                        <a href="https://www.sisimuseum-hofburg.at/en/" target="_blank" rel="noopener noreferrer" title="Sisi Museum Hofburg">Sisi Museum</a> inside the Hofburg.
+                    </p>
+                </article>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <div class="aside-block">
+                <h2>Museums &amp; Addresses</h2>
+                <ul>
+                    <li><strong>Mozarthaus:</strong> Domgasse 5</li>
+                    <li><strong>Beethoven Museum:</strong> Probusgasse 6</li>
+                    <li><strong>Belvedere (Klimt):</strong> Prinz-Eugen-Straße 27</li>
+                    <li><strong>Freud Museum:</strong> Berggasse 19</li>
+                    <li><strong>Sisi Museum:</strong> Hofburg Palace</li>
+                </ul>
+            </div>
+
+            <div class="aside-block">
+                <h2>World Capital of Music</h2>
+                <p>
+                    Joseph Haydn, Franz Schubert, and Johann Strauss II also lived and composed in Vienna,
+                    earning the city its reputation as the capital of classical music.
+                </p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>

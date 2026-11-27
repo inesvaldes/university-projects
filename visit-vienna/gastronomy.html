@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- makes the page scale properly on mobile screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomy | Visit Vienna</title>
+
+    <!-- Google Fonts: Playfair Display for the logo and Ubuntu for regular text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- shared external stylesheet for all 8 pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <!-- fixed header with site title and global navigation menu -->
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="site-title">Visit Vienna</a>
+            <!-- active class marks which page the user is currently viewing -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="people.html">People</a></li>
+                    <li><a href="sightseeing.html">Sightseeing</a></li>
+                    <li><a href="gastronomy.html" class="active">Gastronomy</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- wrapper using CSS Grid for the main column + sidebar layout -->
+    <div class="container page-layout">
+        <!-- primary page content -->
+        <main>
+            <h1>Viennese Gastronomy &amp; Coffeehouses</h1>
+
+            <!-- jump links to food cards and coffee glossary -->
+            <ul class="jump-links">
+                <li><a href="#dishes">Traditional Dishes</a></li>
+                <li><a href="#coffee-guide">Coffee Dictionary</a></li>
+            </ul>
+
+            <!-- top banner photo of Café Central -->
+            <img src="images/cafe.jpg" alt="Illuminated exterior of Café Central in Vienna at night" class="hero-img">
+
+            <!-- 2-column card grid showcasing local food and markets -->
+            <section id="dishes">
+                <h2>Traditional Dishes You Must Try</h2>
+                <div class="card-grid">
+                    <article class="card">
+                        <img src="images/schnitzel.jpg" alt="Traditional Wiener Schnitzel served with lemon and potato salad">
+                        <h3>Wiener Schnitzel</h3>
+                        <p>
+                            Austria's most famous dish: a thin, golden breaded veal cutlet served with a slice of lemon
+                            and traditional Viennese potato salad (Erdäpfelsalat). Well-known spot:
+                            <a href="https://www.figlmueller.at/en/" target="_blank" rel="noopener noreferrer" title="Figlmüller restaurant">Figlmüller</a>.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <img src="images/sacher.jpg" alt="Slice of Original Sachertorte with whipped cream on a Hotel Sacher plate">
+                        <h3>Sachertorte</h3>
+                        <p>
+                            Invented in 1832 by Franz Sacher, this dark chocolate cake has a layer of apricot jam
+                            and glossy chocolate glaze. Try the original recipe at
+                            <a href="https://www.sacher.com/en/original-sacher-torte/" target="_blank" rel="noopener noreferrer" title="Original Sacher-Torte">Hotel Sacher</a>.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <img src="images/naschmarkt.jpg" alt="Fresh fruit and mushroom stalls at Vienna Naschmarkt">
+                        <h3>Naschmarkt</h3>
+                        <p>
+                            Vienna's largest open-air market stretches for 1.5 kilometers with over 100 stalls
+                            selling Austrian cheeses, fresh produce, pastries, spices, and international street food.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <img src="images/cafe.jpg" alt="Historic corner building of Café Central in Vienna">
+                        <h3>Coffeehouse Culture</h3>
+                        <p>
+                            Recognized by <abbr title="United Nations Educational, Scientific and Cultural Organization">UNESCO</abbr>
+                            as intangible cultural heritage, historic cafés like
+                            <a href="https://www.cafecentral.wien/en/" target="_blank" rel="noopener noreferrer" title="Café Central Vienna">Café Central</a>
+                            invite guests to relax over coffee and newspapers without rushing.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <hr>
+
+            <!-- definition list (dl, dt, dd) for coffee names and their descriptions -->
+            <section id="coffee-guide">
+                <h2>Mini Coffee Dictionary</h2>
+                <dl>
+                    <dt>Wiener Melange</dt>
+                    <dd>Espresso topped with steamed milk and milk foam &mdash; similar to a mild cappuccino.</dd>
+
+                    <dt>Einspänner</dt>
+                    <dd>Strong black coffee served in a tall glass with a generous crown of cold whipped cream.</dd>
+
+                    <dt>Verlängerter</dt>
+                    <dd>An espresso lengthened with hot water, usually served with milk on the side.</dd>
+
+                    <dt>Apfelstrudel</dt>
+                    <dd>Warm flaky pastry filled with spiced apples and raisins, often served with vanilla sauce.</dd>
+                </dl>
+            </section>
+        </main>
+
+        <!-- side column with extra facts, links, or tips -->
+        <aside>
+            <div class="aside-block">
+                <h2>Local Wine Taverns</h2>
+                <p>
+                    Vienna is one of the few capital cities with working vineyards inside its borders.
+                    Visit a traditional <strong>Heuriger</strong> tavern in Grinzing or Nussdorf to taste local
+                    white wines like Grüner Veltliner.
+                </p>
+            </div>
+
+            <div class="aside-block">
+                <h2>Dining Tips</h2>
+                <ul>
+                    <li>A glass of cold tap water is always served free with coffee.</li>
+                    <li>Standard tipping in restaurants is around 5% to 10%.</li>
+                    <li>Street sausage stands (Würstelstand) are great for a quick snack.</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <!-- site footer with official external links and a #top jump link -->
+    <footer>
+        <p>&copy; 2026 Visit Vienna &mdash; City Guide &amp; Tourism Presentation</p>
+        <p>
+            Official resources:
+            <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer" title="Official Vienna Tourism Portal">Vienna Tourism</a> |
+            <a href="https://www.wien.gv.at/english/" target="_blank" rel="noopener noreferrer" title="City of Vienna Website">City of Vienna</a> |
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>
