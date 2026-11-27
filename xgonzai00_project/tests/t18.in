@@ -1,0 +1,4 @@
+/* start */ tern(
+	1 , /* c */ add( 2 ,
+3 ) ,
+  mul( 4 , 5 ) ) /* end */
